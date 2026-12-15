@@ -1,0 +1,148 @@
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f1f5f9;
+color: #1e293b;
+line-height: 1.5;
+}
+header {
+background-color: #174a7e;
+color: white;
+text-align: center;
+padding: 28px 15px;
+}
+header h1 {
+margin-bottom: 5px;
+}
+.weather {
+margin: 10px 0 0;
+font-size: 14px;
+opacity: 0.9;
+}
+main {
+max-width: 1000px;
+margin: 25px auto;
+padding: 0 15px;
+}
+.card {
+background-color: white;
+padding: 24px;
+margin-bottom: 25px;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.card[hidden] {
+display: none;
+}
+h2 {
+color: #174a7e;
+}
+label {
+display: block;
+margin-top: 15px;
+margin-bottom: 5px;
+font-weight: bold;
+}
+input,
+select,
+textarea {
+width: 100%;
+padding: 11px;
+border: 1px solid #94a3b8;
+border-radius: 5px;
+font: inherit;
+}
+input:focus,
+select:focus,
+textarea:focus,
+button:focus-visible {
+outline: 3px solid #93c5fd;
+outline-offset: 2px;
+}
+button {
+margin-top: 18px;
+margin-right: 6px;
+padding: 11px 18px;
+background-color: #174a7e;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 15px;
+}
+button:hover {
+background-color: #10375e;
+}
+button.secondary {
+background-color: #64748b;
+}
+#message {
+font-weight: bold;
+}
+.toolbar {
+display: grid;
+grid-template-columns: 2fr 1fr;
+gap: 15px;
+}
+.table-wrapper {
+overflow-x: auto;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+}
+th,
+td {
+padding: 12px;
+border-bottom: 1px solid #cbd5e1;
+text-align: left;
+}
+th {
+background-color: #dbeafe;
+}
+tbody tr.clickable {
+cursor: pointer;
+}
+tbody tr.clickable:hover,
+tbody tr.clickable:focus {
+background-color: #eff6ff;
+outline: none;
+}
+tbody tr.selected {
+background-color: #dbeafe;
+}
+dl {
+display: grid;
+grid-template-columns: max-content 1fr;
+gap: 8px 18px;
+margin: 0;
+}
+dt {
+font-weight: bold;
+}
+dd {
+margin: 0;
+white-space: pre-wrap;
+overflow-wrap: anywhere;
+}
+footer {
+padding: 18px;
+text-align: center;
+background-color: #dbeafe;
+}
+@media (max-width: 600px) {
+.card {
+padding: 16px;
+}
+header h1 {
+font-size: 25px;
+}
+.toolbar {
+grid-template-columns: 1fr;
+gap: 0;
+}
+}

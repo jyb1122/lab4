@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Service Request</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Student Help Desk</h1>
+<p>Report and track computer laboratory problems</p>
+<p id="weather" class="weather" aria-live="polite">Loading weather…</p>
+</header>
+<main>
+<section class="card">
+<h2>Submit a Service Request</h2>
+<p>Complete the form to report a technical problem.</p>
+<form id="requestForm">
+<label for="studentName">Student Name *</label>
+<input type="text" id="studentName"
+maxlength="80" required>
+
+<label for="category">Problem Category *</label>
+<select id="category" required>
+<option value="">Select a category</option>
+<option value="Hardware">Hardware</option>
+<option value="Software">Software</option>
+<option value="Network">Network</option>
+<option value="Other">Other</option>
+</select>
+
+<label for="priority">Priority *</label>
+<select id="priority" required>
+<option value="">Select priority</option>
+<option value="Low">Low</option>
+<option value="Normal">Normal</option>
+<option value="High">High</option>
+</select>
+
+<label for="location">Laboratory Location *</label>
+<input type="text" id="location"
+maxlength="100" required
+placeholder="e.g., Computer Laboratory 1">
+
+<label for="description">Problem Description *</label>
+<textarea id="description" rows="4"
+maxlength="1000" required
+placeholder="Describe the technical problem"></textarea>
+
+<button type="submit">Submit Request</button>
+<button type="reset" class="secondary">Clear Form</button>
+</form>
+<p id="message" role="status" aria-live="polite"></p>
+</section>
+
+<section class="card">
+<h2>Submitted Requests</h2>
+<p>Requests saved in this browser will appear below. Select a row to view details.</p>
+
+<div class="toolbar">
+<div>
+<label for="searchBox">Search</label>
+<input type="search" id="searchBox"
+placeholder="Reference number or category">
+</div>
+<div>
+<label for="statusFilter">Status</label>
+<select id="statusFilter">
+<option value="All">All</option>
+<option value="Pending">Pending</option>
+<option value="In Progress">In Progress</option>
+<option value="Resolved">Resolved</option>
+</select>
+</div>
+</div>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Reference No.</th>
+<th>Student</th>
+<th>Category</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="requestList"></tbody>
+</table>
+</div>
+</section>
+
+<section class="card" id="detailsCard" hidden>
+<h2>Request Details</h2>
+<dl id="details"></dl>
+<label for="detailStatus">Update Status</label>
+<select id="detailStatus">
+<option value="Pending">Pending</option>
+<option value="In Progress">In Progress</option>
+<option value="Resolved">Resolved</option>
+</select>
+<button type="button" id="closeDetails" class="secondary">Close</button>
+</section>
+</main>
+<footer>
+<p>BSIT Laboratory 4 | Student Help Desk Prototype</p>
+</footer>
+</body>
+</html>
